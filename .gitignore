@@ -1,0 +1,50 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE / editor
+.vscode/
+.idea/
+
+# Operating system
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# UniCortex raw research data
+data/raw/
+
+# UniCortex generated processed data
+data/processed/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# MATLAB temporary files
+*.asv
